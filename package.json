@@ -4,8 +4,8 @@
   "description": "",
   "main": "server.js",
   "scripts": {
-    "dev": "nodemon server",
-    "build": "npm run build"
+    "dev": "node init && nodemon server",
+    "build": "node init && npm run build"
   },
   "keywords": [],
   "author": "",
